@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0a0a0c; color: #e8e8ea; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-weight: 300; }
+main { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-weight: 200; letter-spacing: .04em; font-size: 2rem; margin: 0 0 .25rem; }
+h1 span { color: #BDE0FE; }
+.timestamp { color: #9a9aa2; margin: 0 0 2rem; }
+.total { font-size: 3rem; font-weight: 200; margin: 0; color: #BDE0FE; }
+.change { margin: .35rem 0 2.5rem; color: #9a9aa2; }
+.change.up { color: #7ee2a8; }
+.change.down { color: #ff9d9d; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid #222228; font-weight: 300; }
+th { color: #9a9aa2; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.note { color: #6d6d76; font-size: .85rem; margin-top: 2rem; }
