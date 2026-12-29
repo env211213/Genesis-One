@@ -1,0 +1,21 @@
+{
+  "timestamp_hkt": "2026-12-29 08:16-08:20 HKT",
+  "total_usd": 361859.51,
+  "change_usd": -1051.12,
+  "change_pct": -0.29,
+  "previous_timestamp_hkt": "2026-12-28 08:38-08:40 HKT",
+  "wallets": [
+    { "n": 1, "label": "Wallet 1", "platform": "DeBank", "value_usd": 68544 },
+    { "n": 2, "label": "Wallet 2", "platform": "DeBank", "value_usd": 0 },
+    { "n": 3, "label": "Wallet 3", "platform": "DeBank", "value_usd": 3355 },
+    { "n": 4, "label": "Wallet 4", "platform": "DeBank", "value_usd": 123 },
+    { "n": 5, "label": "Wallet 5", "platform": "Jupiter", "value_usd": 58962.47 },
+    { "n": 6, "label": "Wallet 6", "platform": "Jupiter", "value_usd": 15.98 },
+    { "n": 7, "label": "Wallet 7", "platform": "Jupiter", "value_usd": 2.06 },
+    { "n": 8, "label": "Wallet 8", "platform": "DeBank", "value_usd": 20508 },
+    { "n": 9, "label": "Wallet 9", "platform": "DeBank", "value_usd": 33331 },
+    { "n": 10, "label": "Wallet 10", "platform": "DeBank", "value_usd": 5970 },
+    { "n": 11, "label": "Wallet 11", "platform": "DeBank", "value_usd": 6097 },
+    { "n": 12, "label": "Wallet 12", "platform": "DeBank", "value_usd": 164951 }
+  ]
+}
