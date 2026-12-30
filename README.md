@@ -1,5 +1,5 @@
 # Genesis-One
 
-AUM display page. `index.html` renders the latest snapshot from `aum.json`, which Muse updates after each AUM summary.
+SNAP display page. `index.html` renders the latest snapshot from `snap.json`, which Muse refreshes from the SNAP1 tab (A1:D11) of Terence's Google Sheets "AUM" each time he says "SNAP".
 
-Wallet addresses are intentionally omitted — wallets are labelled Wallet 1–12 with platform and value only.
+Wallet AUM is no longer published here.
