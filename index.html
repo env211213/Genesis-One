@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Genesis-One — AUM</title>
+<title>Genesis-One — SNAP</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <h1>Genesis-One <span>— AUM</span></h1>
+  <h1>Genesis-One <span>— SNAP</span></h1>
   <p id="timestamp" class="timestamp">Loading…</p>
+  <p class="label">Total Value</p>
   <p id="total" class="total">—</p>
-  <p id="change" class="change">—</p>
+  <p id="summary" class="change">—</p>
   <table>
-    <thead><tr><th>#</th><th>Wallet</th><th>Platform</th><th class="num">Value (USD)</th></tr></thead>
-    <tbody id="wallets"></tbody>
+    <thead><tr><th></th><th class="num">C/F</th><th class="num">Value</th><th class="num">PnL</th></tr></thead>
+    <tbody id="rows"></tbody>
   </table>
-  <p class="note">Wallet addresses are intentionally omitted.</p>
+  <p class="note">Source: SNAP1. Refreshed when Terence says “SNAP”.</p>
 </main>
 <script src="script.js"></script>
 </body>
